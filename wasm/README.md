@@ -11,7 +11,7 @@ It does not call the OS RNG at runtime.
 
 1. Rust toolchain with the `wasm32-unknown-unknown` target
    (`rustup target add wasm32-unknown-unknown`)
-2. [`wasm-pack`](https://rustwasm.github.io/wasm-pack/)
+2. [`wasm-pack`](https://drager.github.io/wasm-pack/)
    (`cargo install wasm-pack`)
 3. Node.js with npm (LTS is fine). Install from [nodejs.org](https://nodejs.org/)
    or your OS package manager. npm is included with Node.
